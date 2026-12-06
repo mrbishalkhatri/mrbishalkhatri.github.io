@@ -43,6 +43,7 @@ export function SiteHeader() {
           ))}
           <Link to="/templates" className="text-[0.72rem] font-medium uppercase tracking-[0.16em] text-accent transition-colors hover:text-primary">Store</Link>
           <Link to="/cv-builder" className="text-[0.72rem] font-medium uppercase tracking-[0.16em] text-muted-foreground transition-colors hover:text-primary">CV Builder</Link>
+          <Link to="/playground" className="text-[0.72rem] font-medium uppercase tracking-[0.16em] text-muted-foreground transition-colors hover:text-primary">QA Playground</Link>
         </div>
 
         <div className="flex items-center gap-2">
@@ -91,6 +92,7 @@ export function SiteHeader() {
           ))}
           <Link to="/templates" className="rounded-xl px-4 py-2.5 text-sm text-accent">QA Template Store</Link>
           <Link to="/cv-builder" className="rounded-xl px-4 py-2.5 text-sm text-foreground">CV Builder</Link>
+          <Link to="/playground" className="rounded-xl px-4 py-2.5 text-sm text-foreground">QA Playground</Link>
           <a
             href="/#contact"
             className="rounded-xl bg-primary px-4 py-2.5 text-center text-sm text-primary-foreground"
