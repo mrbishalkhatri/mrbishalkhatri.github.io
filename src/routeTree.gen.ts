@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as CvBuilderRouteImport } from './routes/cv-builder'
 import { Route as OrderRouteImport } from './routes/order'
+import { Route as PlaygroundRouteImport } from './routes/playground'
 import { Route as TemplatesRouteImport } from './routes/templates'
 import { Route as BlogAutomatedTestingRouteImport } from './routes/blog.automated-testing'
 import { Route as BlogEffectiveTestCasesRouteImport } from './routes/blog.effective-test-cases'
@@ -29,6 +30,11 @@ const CvBuilderRoute = CvBuilderRouteImport.update({
 const OrderRoute = OrderRouteImport.update({
   id: '/order',
   path: '/order',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PlaygroundRoute = PlaygroundRouteImport.update({
+  id: '/playground',
+  path: '/playground',
   getParentRoute: () => rootRouteImport,
 } as any)
 const TemplatesRoute = TemplatesRouteImport.update({
@@ -51,6 +57,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/cv-builder': typeof CvBuilderRoute
   '/order': typeof OrderRoute
+  '/playground': typeof PlaygroundRoute
   '/templates': typeof TemplatesRoute
   '/blog/automated-testing': typeof BlogAutomatedTestingRoute
   '/blog/effective-test-cases': typeof BlogEffectiveTestCasesRoute
@@ -59,6 +66,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/cv-builder': typeof CvBuilderRoute
   '/order': typeof OrderRoute
+  '/playground': typeof PlaygroundRoute
   '/templates': typeof TemplatesRoute
   '/blog/automated-testing': typeof BlogAutomatedTestingRoute
   '/blog/effective-test-cases': typeof BlogEffectiveTestCasesRoute
@@ -68,6 +76,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/cv-builder': typeof CvBuilderRoute
   '/order': typeof OrderRoute
+  '/playground': typeof PlaygroundRoute
   '/templates': typeof TemplatesRoute
   '/blog/automated-testing': typeof BlogAutomatedTestingRoute
   '/blog/effective-test-cases': typeof BlogEffectiveTestCasesRoute
@@ -78,6 +87,7 @@ export interface FileRouteTypes {
     | '/'
     | '/cv-builder'
     | '/order'
+    | '/playground'
     | '/templates'
     | '/blog/automated-testing'
     | '/blog/effective-test-cases'
@@ -86,6 +96,7 @@ export interface FileRouteTypes {
     | '/'
     | '/cv-builder'
     | '/order'
+    | '/playground'
     | '/templates'
     | '/blog/automated-testing'
     | '/blog/effective-test-cases'
@@ -94,6 +105,7 @@ export interface FileRouteTypes {
     | '/'
     | '/cv-builder'
     | '/order'
+    | '/playground'
     | '/templates'
     | '/blog/automated-testing'
     | '/blog/effective-test-cases'
@@ -103,6 +115,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   CvBuilderRoute: typeof CvBuilderRoute
   OrderRoute: typeof OrderRoute
+  PlaygroundRoute: typeof PlaygroundRoute
   TemplatesRoute: typeof TemplatesRoute
   BlogAutomatedTestingRoute: typeof BlogAutomatedTestingRoute
   BlogEffectiveTestCasesRoute: typeof BlogEffectiveTestCasesRoute
@@ -129,6 +142,13 @@ declare module '@tanstack/react-router' {
       path: '/order'
       fullPath: '/order'
       preLoaderRoute: typeof OrderRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/playground': {
+      id: '/playground'
+      path: '/playground'
+      fullPath: '/playground'
+      preLoaderRoute: typeof PlaygroundRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/templates': {
@@ -159,6 +179,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   CvBuilderRoute: CvBuilderRoute,
   OrderRoute: OrderRoute,
+  PlaygroundRoute: PlaygroundRoute,
   TemplatesRoute: TemplatesRoute,
   BlogAutomatedTestingRoute: BlogAutomatedTestingRoute,
   BlogEffectiveTestCasesRoute: BlogEffectiveTestCasesRoute,
