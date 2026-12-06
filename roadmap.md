@@ -11,6 +11,14 @@
 - [x] Wire header, footer, and homepage buttons to the new pages
 - [x] Upgrade the existing homepage orbit with a cinematic 3D charge, audience launch, impact, and return interaction
 - [x] Replace the hero center circle with a rotating pentagonal prism and smooth its click disappearance and return
-- [ ] Remove stray glyph and dash-like fragments from the hero click sequence
-- [ ] Rebuild the CV builder from the original ZIP with advanced templates and repeatable sections
-- [ ] Migrate both original full blog articles into dedicated portfolio routes
+- [x] Remove stray glyph and dash-like fragments from the hero click sequence
+- [x] Rebuild the CV builder from the original ZIP with advanced templates and repeatable sections
+- [x] Migrate both original full blog articles into dedicated portfolio routes
+- [x] Build /playground construction scene (intro → build → details → complete → playground → loop) with real portfolio preview pieces and full portfolio access
+- [x] Glossy 3D creatures on desktop; matching lightweight SVG/CSS versions on mobile with same colors/behaviors
+- [x] Pointer-following interaction on both desktop and mobile
+- [x] Add "QA Playground" nav link; keep homepage untouched
+- [x] Verify playground in browser (ready signal, click START, phase flow, pause/resume, following, portfolio access and restart)
+- [x] Apply the uploaded nine-scene storyboard, character identities and matching accessories
+- [x] Add scroll timeline control, independent pointer companions and visitor-controlled reverse replay
+- [x] Verify the revised construction, completed links, mobile and reduced-motion views
