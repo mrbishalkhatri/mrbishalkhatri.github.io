@@ -26,7 +26,7 @@ type Cv = { template: Template; accent: string; name: string; title: string; ema
 
 const accents = ["#2a7c6f", "#c8963e", "#1565c0", "#7b1fa2", "#c62828", "#2e7d32", "#0d0d0d"];
 const demo: Cv = {
-  template: "classic", accent: accents[0], name: "Bishal Khatri", title: "QA Engineer", email: "bishalkhatrichettri1@gmail.com", phone: "+977 9810116325", location: "Kathmandu, Nepal", link: "linkedin.com/in/qa-bishal-khatri",
+  template: "classic", accent: accents[0] ?? "#2a7c6f", name: "Bishal Khatri", title: "QA Engineer", email: "bishalkhatrichettri1@gmail.com", phone: "+977 9810116325", location: "Kathmandu, Nepal", link: "linkedin.com/in/qa-bishal-khatri",
   summary: "QA Engineer with 2+ years of experience delivering quality software across 80+ projects. Specialising in test automation, performance testing, and agile QA processes. Passionate about building quality-first engineering cultures.", languages: "English, Nepali, Hindi", interests: "Test Automation, Data Analysis, Agile, Mentoring",
   experiences: [{ id: 1, title: "QA Specialist", company: "Tech Company", from: "Jan 2022", to: "Present", description: "Led QA processes for 80+ web and mobile projects. Reduced testing cycle time by 25% through process automation." }],
   education: [{ id: 2, degree: "Bachelor of Computer Science", school: "Tribhuvan University", from: "2018", to: "2022" }],
